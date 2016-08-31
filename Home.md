@@ -1,0 +1,5 @@
+Welcome to the MatlabTrafficToolbox wiki!
+
+This toolbox is developed within the PhD research of Willem Himpe titled: Integrated Algorithms for Repeated Dynamic Traffic Assignments: The Iterative Link Transmission Model with Equilibrium Assignment Procedure. Text available [here](https://www.mech.kuleuven.be/en/cib/traffic/downloads/PhDtextWilemHimpe).
+
+The main objective of this research is to reduce the computational burden of transportation analyses that include a dynamic traffic assignment (DTA) component. For many applications the numerical evaluation of realistic scenarios is limited because of lacking computing power both in terms of storage capacity and processing time. In practice this has typically resulted in the analysis of only a handful of detailed scenarios or by limiting the spatial and temporal characteristics of each scenario. The contributions of the research are situated on three main (individual) components and on the synergy that emerges when they are considered together:
