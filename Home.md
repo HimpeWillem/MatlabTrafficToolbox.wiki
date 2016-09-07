@@ -1,4 +1,5 @@
-Welcome to the MatlabTrafficToolbox wiki!
+
+# Welcome to the MatlabTrafficToolbox wiki!
 
 This toolbox is developed within the PhD research of Willem Himpe titled: Integrated Algorithms for Repeated Dynamic Traffic Assignments: The Iterative Link Transmission Model with Equilibrium Assignment Procedure. Text available [here](https://www.mech.kuleuven.be/en/cib/traffic/downloads/PhDtextWilemHimpe).
 
